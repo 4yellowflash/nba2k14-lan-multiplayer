@@ -35,7 +35,7 @@ A drop-in `dinput8.dll` proxy mod that restores **direct P2P LAN multiplayer** t
 
 ## Installation
 
-1. Download the latest release zip from the **[Releases](https://github.com/nExysYT/nba2k14-lan-multiplayer/releases)** page.
+1. Download the latest release zip from the **[Releases](https://github.com/4yellowflash/nba2k14-lan-multiplayer/releases)** page.
 2. Extract **`dinput8.dll`** and **`nba2k14_lan.ini`** directly into your NBA 2K14 game folder (next to `nba2k14.exe`).
 3. **Linux (Wine / Bottles / Proton) only:** Make sure Wine loads the local `dinput8.dll` by adding a DLL override `dinput8=n,b` (in Bottles: *Bottle Settings → DLL Overrides → Add `dinput8` → Native then Builtin*).
 4. Launch the game normally!
