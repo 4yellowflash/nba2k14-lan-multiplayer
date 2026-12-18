@@ -111,6 +111,6 @@ This produces a statically linked, dependency-free `dinput8.dll`.
 
 ## Credits & Disclosure
 
-- Created for **NBA 2K14 (PC)** by **nExysYT**.
+- Created for **NBA 2K14 (PC)** by **4yellowflash**.
 - Reverse-engineered and developed with **Google Antigravity** (AI coding assistant).
 - Licensed under the [MIT License](LICENSE). This repository contains **only original C++ proxy source code and configuration** — no game assets, binaries, or decompiled code are included.
