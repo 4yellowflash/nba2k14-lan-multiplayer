@@ -1,0 +1,6 @@
+*.log
+*.dll
+*.zip
+*.o
+*.bin
+.DS_Store
